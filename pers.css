@@ -1,0 +1,37 @@
+*{margin: 0; padding: 0;}
+
+
+:root{
+  --primary-color: #000000;
+  --secondary-color: #ffffff;
+  --secondaryTWO-color: #f2f2f2;
+  --terc-color: #c31e1b;
+  --terctwo-color: #961513;
+  --quar-color: #2a50b1;
+  --quin-color: #e8a60a;
+  --six-color: #5c168a;
+}
+
+
+body {
+   background-color: var(--secondaryTWO-color);
+}
+
+
+.cardum {
+   padding-top: 200px;
+   column-gap: 100px;
+   position: relative;
+}
+
+
+.cardois {
+   margin-top: 90px;
+   margin-bottom: 50px;
+}
+
+
+.card:hover {
+   border: 3px solid var(--six-color);
+   transform: scale(1.1);
+}

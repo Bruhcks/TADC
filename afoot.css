@@ -1,0 +1,21 @@
+*{margin: 0; padding: 0;}
+
+
+:root{
+  --primary-color: #000000;
+  --secondary-color: #ffffff;
+  --secondaryTWO-color: #f2f2f2;
+  --terc-color: #c31e1b;
+  --terctwo-color: #961513;
+  --quar-color: #2a50b1;
+  --quin-color: #e8a60a;
+  --six-color: #5c168a;
+}
+
+
+footer {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  text-align: center;
+  padding: 40px;
+}

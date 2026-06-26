@@ -1,0 +1,245 @@
+*{margin: 0; padding: 0;}
+
+
+:root{
+  --primary-color: #000000;
+  --secondary-color: #ffffff;
+  --secondaryTWO-color: #bbbbbb;
+  --terc-color: #c31e1b;
+  --terctwo-color: #961513;
+  --quar-color: #2a50b1;
+  --quin-color: #e8a60a;
+  --six-color: #5c168a;
+}
+
+
+
+
+header {
+   background-color: var(--primary-color);
+}
+
+
+/* Imagem */
+.banner img {
+   width: 100%;
+   opacity: 0.5;
+}
+/* fim da imagem */
+
+
+main {
+   color: var(--secondary-color);
+   background-image: url(../fundo.png)
+}
+
+
+/* Geral */
+
+
+.subtitulo {
+   padding-top: 15px;
+   padding-left: 5px;
+   padding-bottom: 30px;
+}
+
+
+.TADCtexto{
+   text-align: left;
+  font-family: "Elms Sans", sans-serif;
+ font-optical-sizing: auto;
+ font-weight: 200;
+ font-style: normal;
+}
+
+
+.listatexto {
+   padding-top: 40px;
+   line-height: 3;
+}
+
+
+.serietext {
+   line-height: 2.3;
+}
+
+
+/* sobre a serie */
+
+
+.serieparte {
+   padding-top: 45px;
+   padding-bottom: 40px;
+   padding-right: 8%;
+   padding-left: 8%;
+   backdrop-filter: blur(2px);
+}
+
+
+.blocoum {
+   background-color: var(--primary-color);
+   border-radius: 25px;
+   margin-bottom: 50px;
+   padding: 40px;
+   display: flex;
+   align-content: center;
+}
+
+
+.blocoum img {
+   padding-top: 30px;
+   padding-bottom: 20px;
+   margin-left: 10px;
+}
+
+
+/* estatisticas */
+
+
+.blocodois {
+   background-color: var(--primary-color);
+   border-radius: 25px;
+   margin-bottom: 70px;
+   padding: 40px;
+   display: flex;
+   align-content: center;
+}
+
+
+.blocodois img {
+   padding-top: 20px;
+   padding-bottom: 20px;
+   opacity: 0.9;
+}
+
+
+/* Galeria */
+
+
+.galeria-imagens {
+   display: flex; /* Ativa o alinhamento lado a lado */
+   gap: 1px;     /* Espaçamento entre as imagens */
+}
+
+
+.galeria-imagens img {
+  max-width: 25%; /* Garante que a imagem seja responsiva */
+   height: auto;
+}
+
+
+/* Gooseworx */
+
+
+.goosetitulo {
+   padding-top: 80px;
+   padding-bottom: 20px;
+   padding-left: 5px;
+}
+
+
+.criadora {
+   background-color: var(--primary-color);
+   width: 100%;
+   padding-bottom: 60px;
+}
+
+
+.icon-goose img{
+   border-radius: 300px;
+   margin-bottom: 40px;
+}
+
+
+/* Citacoes */
+
+
+.card {
+   background-color: rgba(0, 0, 0, 0.7);
+}
+
+
+.Cards-citacao {
+   backdrop-filter: blur(3px);
+   padding-top: 100px;
+   padding-bottom: 100px;
+   justify-content: center;
+}
+
+
+.card-body {
+   min-height: 250px;
+   max-height: 250px;
+   text-align: center;
+   justify-content: center;
+   padding-top: 40px;
+   padding-bottom: 0px;
+}
+
+
+.card-text {
+   padding-left: 30px;
+   padding-right: 30px;
+}
+
+
+.card-title {
+   padding-top: 10px;
+}
+
+
+.citacao {
+   padding-top: 20px;
+}
+
+
+/* Glitch */
+
+
+.produtora {
+   backdrop-filter: blur(3px);
+   width: 100%;
+}
+
+
+.glitchpart {
+   background-color: #e6e6e6;
+}
+
+
+.icon {
+   display: flex;
+   justify-content: center;
+}
+
+
+.glitchtitulo {
+   padding-bottom: 20px;
+   text-align: center;
+   color: var(--primary-color);
+}
+
+
+.glitchtext {
+   text-align: center;
+   color: var(--primary-color);
+   padding-left: 15%;
+   padding-right: 15%;
+   padding-bottom: 50px;
+   font-family: "Elms Sans", sans-serif;
+   font-optical-sizing: auto;
+   font-weight: 200;
+   font-style: normal;;
+
+
+}
+
+
+.trailer {
+   justify-content: center;
+   display: flex;
+   padding-bottom: 90px;
+}
+
+
+
